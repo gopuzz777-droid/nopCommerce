@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="10" name="ChromeTest">
+  
+    <classes>
+
+        
+        <class name="testCase.TC01_UserRegistration"/>
+        <class name="testCase.TC02_SearchTest"/>
+        <class name="testCase.TC03_CurrencyDropdown"/>
+        <class name="testCase.TC_04ProductWishlist"/>
+        <class name="testCase.TC05_ShoppingCart"/>
+        <class name="testCase.TC06_CartCheckout"/>
+        <class name="testCase.TC07_FilterProducts"/>
+        <class name="testCase.TC08_NewsLink"/>
+        <class name="testCase.TC09_AddReview"/>
+        <class name="testCase.TC10_ApplyVendorAccount"/>
+        <class name="testCase.TC11_TestOrderDetails"/>
+        <class name="testCase.TC12_Logout"/>
+
+        
+        
+
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

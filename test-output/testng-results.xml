@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-29T22:10:06 IST" name="Grouped Test Suite" finished-at="2025-09-29T22:10:07 IST" duration-ms="564">
+    <groups>
+      <group name="regression">
+        <method signature="TC02_SearchTest.testsearch()[pri:0, instance:testCase.TC02_SearchTest@2c5529ab]" name="testsearch" class="testCase.TC02_SearchTest"/>
+        <method signature="TC03_CurrencyDropdown.testcurrencyDropdown()[pri:0, instance:testCase.TC03_CurrencyDropdown@39a8312f]" name="testcurrencyDropdown" class="testCase.TC03_CurrencyDropdown"/>
+        <method signature="TC05_ShoppingCart.testAddToCart()[pri:0, instance:testCase.TC05_ShoppingCart@2c532cd8]" name="testAddToCart" class="testCase.TC05_ShoppingCart"/>
+        <method signature="TC07_FilterProducts.testfilter()[pri:0, instance:testCase.TC07_FilterProducts@51972dc7]" name="testfilter" class="testCase.TC07_FilterProducts"/>
+        <method signature="TC09_AddReview.testaddreview()[pri:0, instance:testCase.TC09_AddReview@2002348]" name="testaddreview" class="testCase.TC09_AddReview"/>
+        <method signature="TC11_TestOrderDetails.testOrderdetails()[pri:0, instance:testCase.TC11_TestOrderDetails@31000e60]" name="testOrderdetails" class="testCase.TC11_TestOrderDetails"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="TC01_UserRegistration.verifyUserReg()[pri:0, instance:testCase.TC01_UserRegistration@7103cb56]" name="verifyUserReg" class="testCase.TC01_UserRegistration"/>
+        <method signature="TC06_CartCheckout.testcheckout()[pri:0, instance:testCase.TC06_CartCheckout@294e5088]" name="testcheckout" class="testCase.TC06_CartCheckout"/>
+        <method signature="TC08_NewsLink.testNewslink()[pri:0, instance:testCase.TC08_NewsLink@3700ec9c]" name="testNewslink" class="testCase.TC08_NewsLink"/>
+        <method signature="TC10_ApplyVendorAccount.testVendoraccount()[pri:0, instance:testCase.TC10_ApplyVendorAccount@5911e990]" name="testVendoraccount" class="testCase.TC10_ApplyVendorAccount"/>
+        <method signature="TC12_Logout.testLogout()[pri:0, instance:testCase.TC12_Logout@1d470d0]" name="testLogout" class="testCase.TC12_Logout"/>
+        <method signature="TC_04ProductWishlist.testwishlist()[pri:0, instance:testCase.TC_04ProductWishlist@5f6722d3]" name="testwishlist" class="testCase.TC_04ProductWishlist"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-09-29T22:10:06 IST" name="ChromeTest" finished-at="2025-09-29T22:10:07 IST" duration-ms="564">
+      <class name="testCase.TC06_CartCheckout">
+        <test-method signature="testcheckout()[pri:0, instance:testCase.TC06_CartCheckout@294e5088]" started-at="2025-09-29T22:10:07 IST" name="testcheckout" finished-at="2025-09-29T22:10:07 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcheckout -->
+      </class> <!-- testCase.TC06_CartCheckout -->
+      <class name="testCase.TC07_FilterProducts">
+        <test-method signature="testfilter()[pri:0, instance:testCase.TC07_FilterProducts@51972dc7]" started-at="2025-09-29T22:10:07 IST" name="testfilter" finished-at="2025-09-29T22:10:07 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testfilter -->
+      </class> <!-- testCase.TC07_FilterProducts -->
+      <class name="testCase.TC11_TestOrderDetails">
+        <test-method signature="testOrderdetails()[pri:0, instance:testCase.TC11_TestOrderDetails@31000e60]" started-at="2025-09-29T22:10:07 IST" name="testOrderdetails" finished-at="2025-09-29T22:10:07 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOrderdetails -->
+      </class> <!-- testCase.TC11_TestOrderDetails -->
+      <class name="testCase.TC10_ApplyVendorAccount">
+        <test-method signature="testVendoraccount()[pri:0, instance:testCase.TC10_ApplyVendorAccount@5911e990]" started-at="2025-09-29T22:10:07 IST" name="testVendoraccount" finished-at="2025-09-29T22:10:07 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVendoraccount -->
+      </class> <!-- testCase.TC10_ApplyVendorAccount -->
+      <class name="testCase.TC02_SearchTest">
+        <test-method signature="testsearch()[pri:0, instance:testCase.TC02_SearchTest@2c5529ab]" started-at="2025-09-29T22:10:07 IST" name="testsearch" finished-at="2025-09-29T22:10:07 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsearch -->
+      </class> <!-- testCase.TC02_SearchTest -->
+      <class name="testCase.TC05_ShoppingCart">
+        <test-method signature="testAddToCart()[pri:0, instance:testCase.TC05_ShoppingCart@2c532cd8]" started-at="2025-09-29T22:10:07 IST" name="testAddToCart" finished-at="2025-09-29T22:10:07 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddToCart -->
+      </class> <!-- testCase.TC05_ShoppingCart -->
+      <class name="testCase.TC03_CurrencyDropdown">
+        <test-method signature="testcurrencyDropdown()[pri:0, instance:testCase.TC03_CurrencyDropdown@39a8312f]" started-at="2025-09-29T22:10:07 IST" name="testcurrencyDropdown" finished-at="2025-09-29T22:10:07 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcurrencyDropdown -->
+      </class> <!-- testCase.TC03_CurrencyDropdown -->
+      <class name="testCase.TC_04ProductWishlist">
+        <test-method signature="testwishlist()[pri:0, instance:testCase.TC_04ProductWishlist@5f6722d3]" started-at="2025-09-29T22:10:07 IST" name="testwishlist" finished-at="2025-09-29T22:10:07 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testwishlist -->
+      </class> <!-- testCase.TC_04ProductWishlist -->
+      <class name="testCase.TC09_AddReview">
+        <test-method signature="testaddreview()[pri:0, instance:testCase.TC09_AddReview@2002348]" started-at="2025-09-29T22:10:07 IST" name="testaddreview" finished-at="2025-09-29T22:10:07 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testaddreview -->
+      </class> <!-- testCase.TC09_AddReview -->
+      <class name="testCase.TC08_NewsLink">
+        <test-method signature="testNewslink()[pri:0, instance:testCase.TC08_NewsLink@3700ec9c]" started-at="2025-09-29T22:10:07 IST" name="testNewslink" finished-at="2025-09-29T22:10:07 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNewslink -->
+      </class> <!-- testCase.TC08_NewsLink -->
+      <class name="testCase.TC01_UserRegistration">
+        <test-method signature="verifyUserReg()[pri:0, instance:testCase.TC01_UserRegistration@7103cb56]" started-at="2025-09-29T22:10:07 IST" name="verifyUserReg" finished-at="2025-09-29T22:10:07 IST" duration-ms="73" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserReg -->
+      </class> <!-- testCase.TC01_UserRegistration -->
+      <class name="testCase.TC12_Logout">
+        <test-method signature="testLogout()[pri:0, instance:testCase.TC12_Logout@1d470d0]" started-at="2025-09-29T22:10:07 IST" name="testLogout" finished-at="2025-09-29T22:10:07 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogout -->
+      </class> <!-- testCase.TC12_Logout -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- Grouped Test Suite -->
+</testng-results>

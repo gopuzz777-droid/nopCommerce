@@ -1,0 +1,36 @@
+2025-09-29 19:09:51 [main] INFO  testCase.TC01_UserRegistration - Starting verifyUserReg test
+2025-09-29 19:19:40 [main] INFO  testCase.TC11_TestOrderDetails - ***** Starting testOrderdetails *****
+2025-09-29 19:19:40 [main] ERROR testCase.TC11_TestOrderDetails - Test failed due to exception: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2025-09-29 19:20:29 [main] INFO  testCase.TC11_TestOrderDetails - ***** Starting testOrderdetails *****
+2025-09-29 19:20:29 [main] ERROR testCase.TC11_TestOrderDetails - Test failed due to exception: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2025-09-29 19:20:43 [main] INFO  testCase.TC01_UserRegistration - Starting verifyUserReg test
+2025-09-29 19:21:14 [main] INFO  testCase.TC11_TestOrderDetails - ***** Starting testOrderdetails *****
+2025-09-29 19:21:14 [main] ERROR testCase.TC11_TestOrderDetails - Test failed due to exception: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2025-09-29 19:21:23 [main] INFO  testCase.TC01_UserRegistration - Starting verifyUserReg test
+2025-09-29 19:23:35 [main] INFO  testCase.TC01_UserRegistration - Starting verifyUserReg test
+2025-09-29 19:24:06 [main] INFO  testCase.TC11_TestOrderDetails - ***** Starting testOrderdetails *****
+2025-09-29 19:24:06 [main] ERROR testCase.TC11_TestOrderDetails - Test failed due to exception: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2025-09-29 19:27:42 [main] INFO  testCase.TC01_UserRegistration - Starting verifyUserReg test
+2025-09-29 19:27:43 [main] INFO  testCase.TC01_UserRegistration - Clicked Register on HomePage
+2025-09-29 19:27:45 [main] INFO  testCase.TC01_UserRegistration - Clicked Register on Registration Page
+2025-09-29 19:27:45 [main] INFO  testCase.TC01_UserRegistration - Confirmation message: Your registration completed
+2025-09-29 19:29:43 [main] INFO  testCase.TC11_TestOrderDetails - ***** Starting testOrderdetails *****
+2025-09-29 19:29:44 [main] INFO  testCase.TC11_TestOrderDetails - HomePage object created
+2025-09-29 19:29:44 [main] INFO  testCase.TC11_TestOrderDetails - Clicked on Register link
+2025-09-29 19:29:44 [main] INFO  testCase.TC11_TestOrderDetails - ProductCategoryPage object created
+2025-09-29 19:29:46 [main] INFO  testCase.TC11_TestOrderDetails - ShoppingCartPage object created
+2025-09-29 19:29:49 [main] INFO  testCase.TC11_TestOrderDetails - BillingPage object created
+2025-09-29 19:29:50 [main] INFO  testCase.TC11_TestOrderDetails - ShippingPage object created
+2025-09-29 19:29:51 [main] INFO  testCase.TC11_TestOrderDetails - PaymentPage object created
+2025-09-29 19:29:53 [main] INFO  testCase.TC11_TestOrderDetails - OrderDetailsPage object created
+2025-09-29 19:29:57 [main] INFO  testCase.TC11_TestOrderDetails - ***** Finished testOrderdetails *****
+2025-09-29 19:39:01 [main] INFO  testCase.TC01_UserRegistration - Starting verifyUserReg test
+2025-09-29 19:39:01 [main] INFO  testCase.TC11_TestOrderDetails - ***** Starting testOrderdetails *****
+2025-09-29 19:39:01 [main] ERROR testCase.TC11_TestOrderDetails - Test failed due to exception: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2025-09-29 22:10:07 [main] INFO  testCase.TC01_UserRegistration - Starting verifyUserReg test
+2025-09-29 22:10:07 [main] INFO  testCase.TC11_TestOrderDetails - ***** Starting testOrderdetails *****
+2025-09-29 22:10:07 [main] ERROR testCase.TC11_TestOrderDetails - Test failed due to exception: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2025-09-29 22:11:10 [main] INFO  testCase.TC01_UserRegistration - Starting verifyUserReg test
+2025-09-29 22:11:11 [main] INFO  testCase.TC01_UserRegistration - Clicked Register on HomePage
+2025-09-29 22:11:12 [main] INFO  testCase.TC01_UserRegistration - Clicked Register on Registration Page
+2025-09-29 22:11:12 [main] INFO  testCase.TC01_UserRegistration - Confirmation message: Your registration completed
